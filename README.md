@@ -79,3 +79,7 @@ made by <a href="https://gravatar.com/fantasticcherryblossomef40d159a8">ehsan(un
 <a href="">MIT License</a>
 
 Copyright (c) 2025 <a href="https://gravatar.com/fantasticcherryblossomef40d159a8">UndrDsk0M</a>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
